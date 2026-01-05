@@ -1,0 +1,173 @@
+/* 🔹 Base Styles (Mobile First) */
+body {
+  font-family: "Poppins", sans-serif;
+  background: #f5f7fa;
+  color: #1f2937;
+  margin: 0;
+  padding: 0;
+}
+
+/* 🔹 Layout */
+.flex {
+  display: flex;
+  flex-direction: column; /* stack on mobile */
+  gap: 16px;
+  padding: 12px;
+}
+
+/* 🔹 Sidebar Filters */
+aside {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  padding: 15px;
+}
+
+aside h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #1e3a8a;
+  margin-bottom: 10px;
+}
+
+aside h4 {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #374151;
+  margin-top: 12px;
+}
+
+/* Inputs & Dropdown */
+aside input[type="text"],
+aside select,
+aside button {
+  width: 90%;
+  border: 2px solid #e5e7eb;
+  padding: 8px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+aside input[type="text"]:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 4px rgba(37, 99, 235, 0.3);
+}
+
+aside select:hover,
+aside button:hover {
+  border-color: #2563eb;
+  background: #2563eb;
+  color: white;
+  transform: scale(1.02);
+}
+
+/* 🔹 Products Section */
+main h2 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #111827;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+/* 🔹 Product Grid */
+main .grid {
+  display: grid;
+  grid-template-columns: 1fr; /* ✅ Single column on mobile */
+  gap: 12px;
+}
+
+main .grid > div {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 12px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+main .grid > div:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+}
+
+/* 🔹 Product Image */
+main img {
+  width: 100%;
+  height: 140px;
+  object-fit: contain;
+  border-radius: 10px;
+  margin-bottom: 8px;
+}
+
+/* 🔹 Product Title & Text */
+main h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+main p {
+  font-size: 0.85rem;
+  color: #6b7280;
+  margin-bottom: 6px;
+}
+
+main p:last-of-type {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #2563eb;
+}
+
+/* 🔹 "View" Button */
+main a {
+  display: inline-block;
+  margin-top: 8px;
+  background: #2563eb;
+  color: #ffffff;
+  font-weight: 500;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+main a:hover {
+  background: #1e40af;
+  transform: scale(1.05);
+}
+
+/* 🔹 Tablet (≥ 600px) */
+@media (min-width: 600px) {
+  main .grid {
+    grid-template-columns: repeat(2, 1fr); /* 2 per row */
+  }
+}
+
+/* 🔹 Desktop (≥ 1024px) */
+@media (min-width: 1024px) {
+  .flex {
+    flex-direction: row; /* sidebar + products side by side */
+    align-items: flex-start;
+  }
+
+  aside {
+    width: 280px;
+    position: sticky;
+    top: 20px;
+    flex-shrink: 0;
+  }
+
+  main .grid {
+    grid-template-columns: repeat(3, 1fr); /* 3 per row */
+    gap: 20px;
+  }
+
+  main h2 {
+    font-size: 2rem;
+    text-align: left;
+  }
+}

@@ -1,0 +1,125 @@
+/* Full-screen gradient background with smooth animation */
+.register-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(-45deg, #ff512f, #dd2476, #24c6dc, #514a9d);
+  background-size: 400% 400%;
+  animation: bgShift 12s ease infinite;
+  font-family: "Poppins", sans-serif;
+  padding: 15px; /* prevents content cut on small devices */
+}
+
+/* Gradient animation */
+@keyframes bgShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Register card box (glassmorphism) */
+.register-box {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 40px 30px;
+  width: 100%;
+  max-width: 380px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+  animation: fadeInUp 1s ease forwards;
+  transform: translateY(40px);
+  opacity: 0;
+}
+
+/* Fade-up animation */
+@keyframes fadeInUp {
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Title styling */
+.register-box h2 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 20px;
+  text-align: center;
+  letter-spacing: 1px;
+  animation: glowText 2s ease-in-out infinite alternate;
+}
+
+/* Glowing text animation */
+@keyframes glowText {
+  from { text-shadow: 0 0 8px #ff6a00, 0 0 16px #ee0979; }
+  to { text-shadow: 0 0 20px #ff6a00, 0 0 40px #ee0979; }
+}
+
+/* Inputs */
+.register-box input {
+  width: 100%;
+  padding: 12px 10px;
+  margin: 10px 0;
+  border: none;
+  outline: none;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.25);
+  color: #fff;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.register-box input::placeholder {
+  color: #f0f0f0;
+}
+
+.register-box input:focus {
+  background: rgba(255, 255, 255, 0.35);
+  transform: scale(1.05);
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.4);
+}
+
+/* Button */
+.register-box button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #fff;
+  background: linear-gradient(135deg, #ff512f, #dd2476);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.register-box button:hover {
+  transform: translateY(-3px) scale(1.03);
+  background: linear-gradient(135deg, #24c6dc, #514a9d);
+  box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+/* Mobile Responsiveness 📱 */
+@media (max-width: 480px) {
+  .register-box {
+    padding: 25px 20px;
+    max-width: 95%;
+  }
+
+  .register-box h2 {
+    font-size: 1.5rem;
+  }
+
+  .register-box input {
+    font-size: 0.9rem;
+    padding: 10px 12px;
+  }
+
+  .register-box button {
+    font-size: 0.95rem;
+    padding: 10px;
+  }
+}

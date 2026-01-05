@@ -1,0 +1,120 @@
+/* Navbar.css */
+
+/* Smooth transitions for everything */
+* {
+  transition: all 0.3s ease;
+}
+
+.navbar-container {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  background:linear-gradient(90deg, #4471f6 20%, #2168b9 100%);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  z-index: 1000;
+}
+
+/* Search Bar */
+.search-container {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 500px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #ffffff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+.search-container input {
+  flex: 1;
+  padding: 10px 14px;
+  border: none;
+  outline: none;
+  font-size: 15px;
+  color: #333;
+  background: transparent;
+}
+
+.search-container input::placeholder {
+  color: #888;
+}
+
+.search-container button {
+  background: #facc15; /* yellow */
+  border: none;
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.search-container button:hover {
+  background: #eab308; /* darker yellow */
+}
+
+/* Menu Items */
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 28px; /* nice spacing */
+}
+
+.menu a {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 15px;
+  font-weight: 500;
+  background-color: #4571f6d5;
+  color: rgb(207, 21, 21);
+  position: relative;
+  text-decoration: none;
+}
+
+/* Cool underline animation */
+.menu a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  background: #facc15;
+  bottom: -4px;
+  left: 0;
+  transition: width 0.3s ease;
+}
+
+.menu a:hover::after {
+  width: 100%;
+}
+
+/* Hover color effect */
+.menu a:hover {
+  color: #01050b;
+}
+
+/* Logo hover animation */
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.logo:hover {
+  transform: scale(1.05);
+  color: #facc15;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .menu {
+    justify-content: center;
+    gap: 18px;
+    margin-top: 10px;
+  }
+
+  .search-container {
+    max-width: 100%;
+  }
+}

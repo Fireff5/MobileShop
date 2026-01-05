@@ -1,0 +1,171 @@
+/* ---------------- Home.css ---------------- */
+
+/* 🌟 Hero Section */
+.Iphone, .Samsung, .OnePlus, .Xiaomi {
+  height: 50vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-size: cover;
+  background-position: center;
+  color: white;
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+  position: relative;
+}
+
+.Iphone {
+  background: linear-gradient(135deg, #000000bb, #1d1d1d99), 
+              url("https://store.storeimages.cdn-apple.com/4668/as-images.apple.com/is/iphone-14-model-unselect-gallery-2-202209?wid=5120&hei=2880&fmt=jpeg&qlt=90&.v=1663703847156");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+.Samsung {
+  background: linear-gradient(135deg, #1c1c1cbb, #004080bb),
+              url("https://images.samsung.com/in/smartphones/galaxy-s24-ultra/images/galaxy-s24-ultra-highlights-color-titanium-orange-back-mo.jpg?imbypass=true");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+.OnePlus {
+  background: linear-gradient(135deg, #330000cc, #66000099),
+              url("https://fdn.gsmarena.com/imgroot/static/headers/makers/oneplus-2023-1.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+.Xiaomi {
+  background: linear-gradient(135deg, #000000aa, #383523aa),
+              url("https://assets.pandaily.com/uploads/2020/05/redmi-k30-pro-5g-phone.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+
+.Big, .big, .Bigsale {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.text.content {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  color: black;
+}
+
+.product.class {
+  background: #2563eb;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease-in-out;
+  display: inline-block;
+}
+.product.class:hover {
+  background: #1e40af;
+  transform: scale(1.05);
+}
+
+/* 🌟 Categories Section */
+section h2 {
+  color: #1e3a8a;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.grid div {
+  transition: all 0.3s ease;
+}
+.grid div:hover {
+  transform: translateY(-5px) scale(1.05);
+}
+
+/* 🌟 Featured Products */
+section .bg-white {
+  transition: all 0.3s ease-in-out;
+}
+section .bg-white:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+section .bg-white img {
+  transition: transform 0.3s ease-in-out;
+}
+section .bg-white:hover img {
+  transform: scale(1.1);
+}
+
+/* 🌟 Responsive Tweaks */
+
+/* Tablet Screens */
+@media (max-width: 768px) {
+  .Iphone, .Samsung, .OnePlus, .Xiaomi {
+    height: 40vh;
+    padding: 20px;
+  }
+
+  .Big, .big, .Bigsale {
+    font-size: 1.8rem;
+  }
+
+  .text.content {
+    font-size: 1rem;
+  }
+
+  .product.class {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+  }
+}
+
+/* Mobile Screens */
+@media (max-width: 480px) {
+  .Iphone, .Samsung, .OnePlus, .Xiaomi {
+    height: auto;
+    padding: 15px;
+    border-radius: 12px;
+  }
+
+  .Big, .big, .Bigsale {
+    font-size: 1.5rem;
+    line-height: 1.3;
+  }
+
+  .text.content {
+    font-size: 0.9rem;
+    margin-bottom: 12px;
+  }
+
+  .product.class {
+    width: 100%;
+    padding: 10px;
+    font-size: 0.85rem;
+    text-align: center;
+  }
+
+  section h2 {
+    font-size: 1.3rem;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+}
